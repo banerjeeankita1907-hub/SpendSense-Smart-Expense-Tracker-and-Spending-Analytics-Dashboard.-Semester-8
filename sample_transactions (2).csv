@@ -1,0 +1,49 @@
+id,date,category,description,amount,payment
+21,2026-09-05,Shopping,Personal items,740,Card
+48,2026-09-07,Food,Groceries,610,Card
+26,2026-09-10,Education,Course material,1130,UPI
+5,2026-09-11,Bills,Internet,980,Cash
+36,2026-09-15,Bills,Mobile recharge,500,UPI
+9,2026-09-16,Transport,Auto fare,190,Card
+25,2026-09-16,Entertainment,Streaming,320,Card
+6,2026-09-18,Shopping,Accessories,1460,Cash
+2,2026-09-19,Food,Groceries,570,UPI
+47,2026-09-20,Transport,Auto fare,480,Cash
+29,2026-09-21,Shopping,Accessories,1370,Cash
+34,2026-09-25,Shopping,Personal items,890,Cash
+3,2026-09-28,Food,Lunch,500,Cash
+30,2026-09-28,Shopping,Personal items,580,UPI
+14,2026-10-01,Food,Coffee,580,UPI
+31,2026-10-02,Transport,Fuel,310,UPI
+42,2026-10-04,Food,Groceries,530,UPI
+22,2026-10-08,Transport,Bus pass,120,UPI
+28,2026-10-08,Shopping,Accessories,1470,Card
+35,2026-10-08,Transport,Metro,280,UPI
+39,2026-10-08,Transport,Bus pass,90,Cash
+27,2026-10-13,Food,Snacks,140,UPI
+12,2026-10-16,Food,Snacks,200,Cash
+38,2026-10-17,Food,Snacks,340,UPI
+13,2026-10-21,Education,Printing,1080,Card
+16,2026-10-25,Food,Lunch,610,UPI
+23,2026-10-25,Food,Lunch,440,Cash
+32,2026-10-25,Education,Printing,120,Cash
+11,2026-10-27,Shopping,Accessories,1030,UPI
+7,2026-11-02,Bills,Electricity,1000,Card
+46,2026-11-08,Education,Course material,930,Card
+40,2026-11-09,Food,Lunch,490,UPI
+37,2026-11-17,Transport,Bus pass,210,Cash
+10,2026-11-18,Transport,Metro,380,Cash
+19,2026-11-20,Food,Groceries,270,Card
+24,2026-11-22,Bills,Mobile recharge,240,UPI
+15,2026-11-23,Food,Snacks,430,Cash
+8,2026-11-25,Entertainment,Streaming,300,Card
+43,2026-11-25,Shopping,Clothing,1520,Card
+1,2026-11-27,Food,Groceries,600,Card
+4,2026-11-27,Food,Lunch,420,Cash
+41,2026-11-27,Entertainment,Streaming,180,Cash
+20,2026-12-02,Education,Books,640,Card
+18,2026-12-03,Food,Coffee,300,Cash
+33,2026-12-07,Food,Lunch,80,Card
+44,2026-12-07,Bills,Electricity,570,Cash
+17,2026-12-13,Food,Snacks,470,Card
+45,2026-12-17,Education,Books,690,UPI

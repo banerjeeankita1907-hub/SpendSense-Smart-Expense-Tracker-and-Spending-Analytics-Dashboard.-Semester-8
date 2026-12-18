@@ -1,0 +1,28 @@
+30-SECOND OPENING
+Good morning. My project is SpendSense, a Smart Expense Tracker and Spending Analytics Dashboard. The objective is to convert individual expense entries into a clear summary of total spending, average transaction value, category-wise spending and monthly trends. I built it as a lightweight browser application using HTML, CSS and JavaScript.
+
+DEMO (45-60 SECONDS)
+1. Open index.html. The dashboard starts with a synthetic sample dataset.
+2. Point to total spend, transaction count, average and top category.
+3. Point to monthly bars and category totals.
+4. Add a sample expense, such as ₹250 for Food by UPI, and show that the dashboard updates immediately.
+5. Click Export CSV. Explain that records are saved in browser localStorage.
+
+VIVA ANSWERS
+Q: Why did you choose this topic?
+A: It is a common data-management problem and lets me demonstrate an end-to-end data workflow in a compact application.
+
+Q: What is the data analytics component?
+A: I use descriptive aggregation: sums, counts, averages and grouping by category and calendar month.
+
+Q: Why localStorage?
+A: It gives simple persistence without setting up a server or database. The trade-off is that data is limited to the current browser profile.
+
+Q: Is your data real?
+A: No. The bundled records are synthetic sample data used to demonstrate the features. A real deployment would require consent-based collection and suitable privacy safeguards.
+
+Q: What would you improve?
+A: I would add a backend database and authentication, import validation, budget alerts, automated tests and optional synchronization.
+
+IMPORTANT HONESTY NOTE
+Do not claim a public cloud deployment, bank integration, real-user study or formal independent test campaign. This package is an offline-ready functional prototype.
